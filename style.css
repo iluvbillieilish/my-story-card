@@ -1,0 +1,79 @@
+/* 全域基礎設定（消除預設邊距） */
+body {
+  background-color: #f5f5f5;
+  font-family: "Helvetica Neue", Arial, "Noto Sans TC", sans-serif;
+  margin: 0;
+  padding: 40px 20px; /* 讓網頁上下有留白 */
+}
+
+/* Q1 技術核心：純 Block 故事卡容器 */
+.story-card {
+  display: block;             /* 嚴格遵守：使用 block 佈局 */
+  max-width: 460px;           /* 限制寬度在 400-500px 之間 */
+  margin: 0 auto;             /* 關鍵：讓區塊元素在頁面水平置中 */
+  background-color: #ffffff;  /* 卡片白色背景 */
+  padding: 30px;              /* 卡片內邊距，讓文字不貼邊 */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* 加點微陰影營造社群卡片感 */
+  border-radius: 12px;        /* 圓角 */
+}
+
+/* 主標題 */
+.main-title {
+  display: block;
+  text-align: center;         /* 文字置中 */
+  font-size: 28px;
+  color: #1a1a1a;
+  margin: 0 0 10px 0;         /* 只有下方留 margin */
+}
+
+/* 副標題 */
+.subtitle {
+  display: block;
+  text-align: center;
+  font-size: 16px;
+  color: #666666;
+  margin: 0 0 25px 0;
+  letter-spacing: 2px;        /* 字距微調 */
+}
+
+/* 圖片容器與圖片 */
+.image-container {
+  display: block;
+  margin: 0 0 8px 0;          /* 與下方圖片說明的距離 */
+}
+
+.main-image {
+  display: block;             /* 圖片預設是 inline，必須強制轉為 block */
+  max-width: 100%;            /* 確保圖片不超出卡片寬度 */
+  height: auto;               /* 依比例縮放 */
+  margin: 0 auto;             /* 圖片在容器內置中 */
+  border-radius: 6px;
+}
+
+/* 圖片說明 */
+.image-caption {
+  display: block;
+  text-align: center;
+  font-size: 12px;            /* 小字號提示 */
+  color: #999999;
+  margin: 0 0 25px 0;         /* 與下方正文的距離 */
+}
+
+/* 正文內容 */
+.body-text {
+  display: block;
+  text-align: justify;        /* 內文左右對齊，排版更像印刷品 */
+  font-size: 15px;
+  color: #333333;
+  line-height: 1.8;           /* 調整行高，比較好閱讀 */
+  margin: 0 0 30px 0;
+}
+
+/* 簽名與日期 */
+.signature-date {
+  display: block;
+  text-align: right;          /* 靠右對齊 */
+  font-size: 13px;
+  color: #888888;
+  margin: 0;
+}
